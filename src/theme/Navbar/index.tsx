@@ -49,20 +49,22 @@ export default function Navbar() {
         {navLinks.map((link) => {
           if (link === "RELEASES") {
             return (
-              <Link
+              <a
                 key={link}
-                to="/releases"
-                className="hover:text-white transition-colors"
+                href="https://github.com/figranium/figranium/releases"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-zinc-400 hover:text-white transition-colors"
               >
                 {link}
-              </Link>
+              </a>
             );
           }
           return (
             <a
               key={link}
               href="#"
-              className="hover:text-white transition-colors"
+              className="text-zinc-400 hover:text-white transition-colors"
             >
               {link}
             </a>
@@ -75,7 +77,7 @@ export default function Navbar() {
           href="https://discord.gg/kPmfbgu9Xn"
           target="_blank"
           rel="noopener noreferrer"
-          className="text-zinc-400 hover:text-white transition-colors"
+          className="text-zinc-400 hover:text-white transition-colors flex items-center"
         >
           <DiscordIcon className="w-5 h-5" />
         </a>
