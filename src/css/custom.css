@@ -42,11 +42,38 @@
   --ifm-background-surface-color: transparent !important;
 }
 
-/* Force Docusaurus wrappers to be fully transparent */
+/* Force Docusaurus wrappers to be black to avoid grey overscroll */
 html,
-body,
+body {
+  background-color: #000 !important;
+  background: #000 !important;
+}
+
 #__docusaurus,
 .main-wrapper {
   background-color: transparent !important;
   background: transparent !important;
+}
+
+/* Hide Ctrl K shortcut text in the search bar */
+[class*="searchBarShortcut_"],
+.searchBarShortcut {
+  display: none !important;
+}
+/* Force search bar to span full width inside the sidebar and remove hover width changes */
+.sidebar-search-container * {
+  transition:
+    width 0s,
+    padding 0s,
+    margin 0s !important;
+}
+
+.sidebar-search-container > div,
+.sidebar-search-container [class*="searchBox_"],
+.sidebar-search-container [class*="searchBar_"],
+.sidebar-search-container .navbar__search,
+.sidebar-search-container input {
+  width: 95% !important;
+  max-width: 95% !important;
+  min-width: 95% !important;
 }

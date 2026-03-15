@@ -43,7 +43,6 @@ const config: Config = {
           // Serve the docs at the site's root
           routeBasePath: "/",
           sidebarPath: "./sidebars.ts",
-          editUrl: "https://github.com/figranium/figranium/tree/main/",
         },
         // Completely disable the blog
         blog: false,
@@ -51,6 +50,20 @@ const config: Config = {
           customCss: "./src/css/custom.css",
         },
       } satisfies Preset.Options,
+    ],
+  ],
+
+  themes: [
+    [
+      require.resolve("@easyops-cn/docusaurus-search-local"),
+      {
+        hashed: true,
+        // Since docs are served at the root
+        docsRouteBasePath: "/",
+        // We disabled the blog
+        indexBlog: false,
+        searchBarShortcutHint: false,
+      },
     ],
   ],
 
